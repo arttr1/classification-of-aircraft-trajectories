@@ -1,0 +1,427 @@
+[
+  {
+    "id": "36de2855",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36decc9b",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36ddc289",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36dea4b2",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36dfe606",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "36dd1fda",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36defdf6",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36dd2ab4",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "36de724f",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36ed9cf1",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "36edd4d7",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36ec8839",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36ed21df",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "36ed71f1",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36f214b4",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "36ef5d99",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36f079ce",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36f0c811",
+    "source": "DefectedData",
+    "n_points": 3
+  },
+  {
+    "id": "36efa8ad",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36f14c2e",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36f11646",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "370deb7b",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "370dad0f",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "370dacb6",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "370e6af6",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "370ddade",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3711dbbf",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "37125b41",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "371197df",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "37128058",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "371185b8",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3712dd89",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "37117d80",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3711f090",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "37144848",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "371273f0",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3712dba3",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "371231d0",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "37213a9d",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3722f06b",
+    "source": "DefectedData",
+    "n_points": 3
+  },
+  {
+    "id": "37211a4e",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "37215190",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "3721ab31",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "37251016",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "37251407",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "3726f1b6",
+    "source": "DefectedData",
+    "n_points": 3
+  },
+  {
+    "id": "37243074",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3724c377",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "37243565",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "37251ed4",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "37256900",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "3723cccc",
+    "source": "DefectedData",
+    "n_points": 3
+  },
+  {
+    "id": "372539d5",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "372abd83",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "3729a64a",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "3729de00",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "372ee292",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "372cf5a5",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "372c298e",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "372da099",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "372d7d55",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "373c4c3f",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "373b7f64",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "373cb0ae",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "373c43ff",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "373f9e2c",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "3741ba10",
+    "source": "DefectedData",
+    "n_points": 4
+  },
+  {
+    "id": "37476b52",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "374684c5",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "37467420",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "3746f7ff",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "37578b64",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36da9ebe",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36db3d03",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36da1eca",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36d9ca7b",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36dadd56",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36d9d0f6",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36daca35",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36dac0f2",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36dac57b",
+    "source": "DefectedData",
+    "n_points": 5
+  },
+  {
+    "id": "36d9c761",
+    "source": "DefectedData",
+    "n_points": 7
+  },
+  {
+    "id": "36da5fd6",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36d8cf05",
+    "source": "DefectedData",
+    "n_points": 6
+  },
+  {
+    "id": "36dbd43b",
+    "source": "DefectedData",
+    "n_points": 6
+  }
+]

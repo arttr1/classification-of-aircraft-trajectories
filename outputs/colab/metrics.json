@@ -1,0 +1,60 @@
+{
+  "device": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "seed": 42,
+  "threshold": 0.6599999999999999,
+  "aggregation": "90th percentile of up to 24 evenly spaced 8-point windows",
+  "confusion_matrix": [
+    [
+      167,
+      48
+    ],
+    [
+      15,
+      34
+    ]
+  ],
+  "report": {
+    "correct": {
+      "precision": 0.9175824175824175,
+      "recall": 0.7767441860465116,
+      "f1-score": 0.8413098236775819,
+      "support": 215.0
+    },
+    "incorrect": {
+      "precision": 0.4146341463414634,
+      "recall": 0.6938775510204082,
+      "f1-score": 0.5190839694656488,
+      "support": 49.0
+    },
+    "accuracy": 0.7613636363636364,
+    "macro avg": {
+      "precision": 0.6661082819619405,
+      "recall": 0.73531086853346,
+      "f1-score": 0.6801968965716154,
+      "support": 264.0
+    },
+    "weighted avg": {
+      "precision": 0.8242321702687556,
+      "recall": 0.7613636363636364,
+      "f1-score": 0.7815027522518823,
+      "support": 264.0
+    }
+  },
+  "balanced_accuracy": 0.73531086853346,
+  "n_train_groups": 790,
+  "n_validation_groups": 263,
+  "n_test_groups": 264,
+  "excluded_short_examples": 85,
+  "epochs": 56,
+  "rules_confusion_same_test": [
+    [
+      177,
+      38
+    ],
+    [
+      38,
+      11
+    ]
+  ]
+}

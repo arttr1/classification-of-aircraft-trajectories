@@ -1,3 +1,28 @@
 data/
 .DS_Store
 
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local skill library and preliminary / large experiment artifacts
+.agents/
+outputs/*
+!outputs/colab/
+outputs/colab/*
+!outputs/colab/metrics.json
+!outputs/colab/versions.json
+!outputs/colab/history.csv
+!outputs/colab/split.json
+!outputs/colab/test_predictions.csv
+!outputs/colab/excluded_examples.json
+!outputs/colab/gpu_model.pt
+!outputs/colab/confusion_matrix.png
+!outputs/colab/report/
+!outputs/colab/production/
+outputs/colab/production/*
+!outputs/colab/production/manifest.json
+!outputs/colab/production/map.html
+
+# Google Drive synchronization temporary files
+.tmp.driveupload/

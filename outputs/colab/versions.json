@@ -1,0 +1,9 @@
+{
+  "torch": "2.14.1+cu130",
+  "ijson": "3.6.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "folium": "0.20.0"
+}

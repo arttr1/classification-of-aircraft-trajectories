@@ -1,0 +1,206 @@
+{
+  "classifier": "hybrid_gpu",
+  "model_threshold": 0.6599999999999999,
+  "config": {
+    "min_points": 30,
+    "min_duration_s": 300,
+    "min_distance_m": 10000,
+    "max_gap_s": 300,
+    "complete_only": false,
+    "endpoint_height_m": 1000,
+    "max_speed_mps": 400,
+    "max_vertical_mps": 80,
+    "spike_residual_m": 1000,
+    "spike_ratio": 3,
+    "saw_turn_deg": 35,
+    "saw_min_count": 4,
+    "speed_disagreement_mps": 100
+  },
+  "files": [
+    {
+      "source": "Russia0302.json",
+      "sha256": "707eedb4e1598f317f165d0c37338d7c791099c78f80087daeb07dd94659e941",
+      "points": 539186,
+      "tracks": 1446,
+      "rejected": 1105,
+      "correct": 209,
+      "incorrect": 132
+    },
+    {
+      "source": "Russia0402.json",
+      "sha256": "900fb612653a17546dbb88b5d4582ad1cd5581eccf5db80dc4573a708b12bead",
+      "points": 834873,
+      "tracks": 2240,
+      "rejected": 1656,
+      "correct": 374,
+      "incorrect": 210
+    },
+    {
+      "source": "Russia0502.json",
+      "sha256": "9cf228a6c296155b3264ada6954d355f37f3a7fc41c5a1fcbbfe4c066866105e",
+      "points": 241658,
+      "tracks": 679,
+      "rejected": 501,
+      "correct": 109,
+      "incorrect": 69
+    },
+    {
+      "source": "Russia1004.json",
+      "sha256": "d8052ec345b9addf14fa2cf9f013f3f26615e066763a51f18fb40dae332ebeb8",
+      "points": 747294,
+      "tracks": 1584,
+      "rejected": 1234,
+      "correct": 170,
+      "incorrect": 180
+    },
+    {
+      "source": "Russia1102.json",
+      "sha256": "ac57e788bcb97517938106c2d6ad86846e9f9d096f9aec91f0c9910bf53844df",
+      "points": 529982,
+      "tracks": 1427,
+      "rejected": 1013,
+      "incorrect": 180,
+      "correct": 234
+    },
+    {
+      "source": "Russia1202.json",
+      "sha256": "5af95fdf357eb70621ce597d1d9e4950854a7abcc1d2adb1612c1b3ce54e6a4e",
+      "points": 571493,
+      "tracks": 1510,
+      "rejected": 1081,
+      "incorrect": 179,
+      "correct": 250
+    },
+    {
+      "source": "Russia1404.json",
+      "sha256": "182365c3853e2911d0bc857cc55fe23ac1da360d23284c1176610331a960bab3",
+      "points": 967981,
+      "tracks": 1970,
+      "rejected": 1487,
+      "incorrect": 268,
+      "correct": 215
+    },
+    {
+      "source": "Russia1703.json",
+      "sha256": "861719a8347b81f62e6436f02bae8bb4075c3d93aeeeb35b96f29aa78e101a8e",
+      "points": 589742,
+      "tracks": 1428,
+      "rejected": 1082,
+      "incorrect": 142,
+      "correct": 204
+    },
+    {
+      "source": "Russia1802.json",
+      "sha256": "340aa2c16f6b9b06078dc4f57808d43439f2a25af4eaf109bcccf793520b717f",
+      "points": 601110,
+      "tracks": 1445,
+      "rejected": 1112,
+      "incorrect": 155,
+      "correct": 178
+    },
+    {
+      "source": "Russia1803.json",
+      "sha256": "8015de69b6a04ee84677ed1d6eb685adbfc32096219db130fcea7cf78fe4db73",
+      "points": 578390,
+      "tracks": 1434,
+      "rejected": 1093,
+      "correct": 209,
+      "incorrect": 132
+    },
+    {
+      "source": "Russia1903.json",
+      "sha256": "12224b9ff7d6ce9f7dd307d6565fe3b4ef5af165483dc05ebfb2c57088c9fcca",
+      "points": 565363,
+      "tracks": 1457,
+      "rejected": 1114,
+      "incorrect": 129,
+      "correct": 214
+    },
+    {
+      "source": "Russia2002.json",
+      "sha256": "9dbae3579ff3ecfd9f114042304c33e77bd6ca0894d31a437f4706240cb8180f",
+      "points": 558863,
+      "tracks": 1477,
+      "rejected": 991,
+      "correct": 304,
+      "incorrect": 182
+    },
+    {
+      "source": "Russia2003.json",
+      "sha256": "0bdff71388ffe23a0f6be7632f927bb214ced4642923cab54464ced6a4eda3be",
+      "points": 617721,
+      "tracks": 1559,
+      "rejected": 1181,
+      "incorrect": 157,
+      "correct": 221
+    },
+    {
+      "source": "Russia2205.json",
+      "sha256": "acd9d7f961ead0180c04163d7b3b0be9f0c07bda3ef713ab31d5dec9514ba9b7",
+      "points": 679852,
+      "tracks": 1689,
+      "rejected": 1281,
+      "correct": 253,
+      "incorrect": 155
+    },
+    {
+      "source": "Russia2402.json",
+      "sha256": "7a03204ff62cbda10daa8b5eb1b36a0ce4f5c6806c1905a060251ee58d4440f7",
+      "points": 636300,
+      "tracks": 1688,
+      "incorrect": 210,
+      "rejected": 1189,
+      "correct": 289
+    },
+    {
+      "source": "Russia2403.json",
+      "sha256": "b8afd83c0fc8af3dc1168e352bea43f3efb7af9917b231a71820ce91c9ea5c2a",
+      "points": 544592,
+      "tracks": 1424,
+      "rejected": 1090,
+      "incorrect": 158,
+      "correct": 176
+    },
+    {
+      "source": "Russia2701.json",
+      "sha256": "d0934438e254e4400f8bb1bc413f1b6478c428747ebac392cb818aefd6878fcf",
+      "points": 490754,
+      "tracks": 1392,
+      "rejected": 1068,
+      "incorrect": 126,
+      "correct": 198
+    },
+    {
+      "source": "Russia2801.json",
+      "sha256": "cdb4b4fa17122f1e1e96fcec3e71292ba928192dacc48ea064950d49dd937a64",
+      "points": 487682,
+      "tracks": 1429,
+      "rejected": 1091,
+      "correct": 215,
+      "incorrect": 123
+    },
+    {
+      "source": "Russia2901.json",
+      "sha256": "fa1761fc24c4cb8969690554cb28dadd39d06f8c7083496addd53347c2cf64e3",
+      "points": 576481,
+      "tracks": 1669,
+      "rejected": 1237,
+      "correct": 275,
+      "incorrect": 157
+    },
+    {
+      "source": "Russia3001.json",
+      "sha256": "d5f1e94b1124025a043348d7feba02041fda1b0f625767ad5b9fe34d014e56af",
+      "points": 461196,
+      "tracks": 1366,
+      "rejected": 1039,
+      "incorrect": 130,
+      "correct": 197
+    }
+  ],
+  "output_points": {
+    "correct": 1225939,
+    "incorrect": 1317573,
+    "rejected": 9277001
+  }
+}
