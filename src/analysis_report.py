@@ -1,5 +1,5 @@
 """Generate a traceable Russian report from a completed Colab experiment."""
-import base64, collections, html, json
+import collections, json
 from pathlib import Path
 from os.path import relpath
 from datetime import datetime
@@ -207,12 +207,8 @@ def run(output='outputs/colab', report_dir='docs/practice'):
 - Kassis T., Agarwal V., He Y., Patel D., Brueckner A. M. (2026). [Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents](https://doi.org/10.48550/arXiv.2609.00065). Использованы процедурные рекомендации анализа и визуализации.
 '''
     (rep/'report.md').write_text(report)
-    # Markdown is converted in Colab; all raster figures are embedded in the HTML.
-    import markdown
-    body=markdown.markdown(report,extensions=['fenced_code','tables'])
-    for name in ['cases.png','algorithm.png','confusion_comparison.png']:
-        b64=base64.b64encode((rep/name).read_bytes()).decode();body=body.replace(f'src="{name}"',f'src="data:image/png;base64,{b64}"')
-    (rep/'report.html').write_text('<!doctype html><html lang="ru"><meta charset="utf-8"><title>Классификация траекторий</title><style>body{font:17px/1.6 system-ui;max-width:1000px;margin:40px auto;padding:24px;color:#172334}img{max-width:100%}pre{overflow:auto;background:#f2f5f8;padding:16px}a{color:#075985}</style>'+body+'</html>')
-    print('Отчёт:',rep/'report.html');print('Примеры:',detail);return cases
+    print('Отчёт:', rep / 'report.md')
+    print('Примеры:', detail)
+    return cases
 
 if __name__=='__main__':run()
