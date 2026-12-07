@@ -90,6 +90,6 @@ label
 
 ## Источники
 
-- Предоставленные JSON, презентация и пояснения к слайдам. Материалы задания
+- Предоставленные JSON, презентация и пояснения к слайдам.
 - Junzi Sun. The 1090 Megahertz Riddle: [позиция и высота ADS-B](https://mode-s.org/1090mhz/content/ads-b/3-airborne-position.html), [скорость](https://mode-s.org/1090mhz/content/ads-b/5-airborne-velocity.html). Тип высоты и точность зависят от сообщения; JSON не содержит всех первичных признаков качества.
 - [Документация scikit-learn о разделении выборок](https://scikit-learn.org/stable/modules/cross_validation.html).
