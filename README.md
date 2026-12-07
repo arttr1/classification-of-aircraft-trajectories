@@ -2,7 +2,11 @@
 
 Эксперименты выполняются в Google Colab с GPU. Локально код не обучать и поток не обрабатывать.
 
-Открытый ноутбук: https://colab.research.google.com/drive/1dBorNnvlG9iXB8jnzQLTK-hqOQxORk89
+[Открыть ноутбук из GitHub в Colab](https://colab.research.google.com/github/arttr1/classification-of-aircraft-trajectories/blob/main/notebooks/flight_classification_colab.ipynb) · [Исходная копия на Google Drive](https://colab.research.google.com/drive/1dBorNnvlG9iXB8jnzQLTK-hqOQxORk89)
+
+[Отчёт по практике](outputs/colab/report/report.md) содержит схему алгоритма, сравнение реального манёвра с пилообразным дефектом и матрицы ошибок. Интерактивные HTML-карты можно скачать из репозитория и открыть в браузере.
+
+Для повторного запуска загрузите материалы задания и поместите сырые JSON в `data/alltracks/`, а размеченные `CorrectData.json` и `DefectedData.json` в `data/examples/`. При необходимости поменяйте `PROJECT` в ноутбуке. Сырые данные и полные выходные JSON хранятся вне Git.
 
 Проект в Colab: `/content/drive/Othercomputers/My Mac/trajectories_classification`.
 
