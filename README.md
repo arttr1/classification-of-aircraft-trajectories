@@ -4,7 +4,7 @@
 
 [Открыть ноутбук из GitHub в Colab](https://colab.research.google.com/github/arttr1/classification-of-aircraft-trajectories/blob/main/notebooks/flight_classification_colab.ipynb) · [Исходная копия на Google Drive](https://colab.research.google.com/drive/1dBorNnvlG9iXB8jnzQLTK-hqOQxORk89)
 
-[Отчёт по практике (PDF)](docs/practice/report.pdf) содержит схему алгоритма, сравнение манёвра с пилообразным дефектом и матрицы ошибок. Исходный Markdown, рисунки и таблицы отчёта лежат рядом в `docs/practice/`.
+[Отчёт по практике (PDF)](docs/report.pdf) содержит схему алгоритма, сравнение манёвра с пилообразным дефектом и матрицы ошибок. Исходный Markdown, рисунки и таблицы отчёта хранятся в `docs/practice/`.
 
 HTML-файлы можно скачать и открыть в браузере:
 
