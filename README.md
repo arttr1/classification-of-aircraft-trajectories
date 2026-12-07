@@ -11,9 +11,7 @@ HTML-файлы можно скачать и открыть в браузере:
 - [Карта сравнения](docs/practice/cases_map.html) показывает оба размеченных примера. [Манёвр](docs/practice/case_1_map.html) и [пилообразный фрагмент](docs/practice/case_2_map.html) доступны на отдельных картах с увеличением нужного участка.
 - [Карта обработанного потока](outputs/colab/production/map.html) показывает по восемь примеров двух классов, присвоенных алгоритмом.
 
-Для повторного запуска загрузите материалы задания и поместите сырые JSON в `data/alltracks/`, а размеченные `CorrectData.json` и `DefectedData.json` в `data/examples/`. При необходимости поменяйте `PROJECT` в ноутбуке. Сырые данные и полные выходные JSON хранятся вне Git.
-
-Проект в Colab: `/content/drive/Othercomputers/My Mac/trajectories_classification`.
+Для запуска поместите копию репозитория в папку на своём Google Drive. Загрузите материалы задания и поместите сырые JSON в `data/alltracks/`, а размеченные `CorrectData.json` и `DefectedData.json` в `data/examples/`. После подключения Drive укажите путь к своей папке проекта в переменной `PROJECT` в ноутбуке. Сырые данные и полные выходные JSON хранятся вне Git.
 
 - `src/trajectory.py`: загрузка двух форматов JSON, предварительный отбор, физические критерии, экспорт исходных записей.
 - `src/gpu_experiment.py`: обучение PyTorch на CUDA, разделение по рейсам, выбор порога по валидации, тест.
