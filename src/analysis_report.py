@@ -204,7 +204,6 @@ def run(output='outputs/colab', report_dir='docs/practice'):
 - Предоставленные JSON, презентация и пояснения к слайдам. Материалы задания
 - Junzi Sun. The 1090 Megahertz Riddle: [позиция и высота ADS-B](https://mode-s.org/1090mhz/content/ads-b/3-airborne-position.html), [скорость](https://mode-s.org/1090mhz/content/ads-b/5-airborne-velocity.html). Тип высоты и точность зависят от сообщения; JSON не содержит всех первичных признаков качества.
 - [Документация scikit-learn о разделении выборок](https://scikit-learn.org/stable/modules/cross_validation.html).
-- Kassis T., Agarwal V., He Y., Patel D., Brueckner A. M. (2026). [Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents](https://doi.org/10.48550/arXiv.2609.00065). Использованы процедурные рекомендации анализа и визуализации.
 '''
     (rep/'report.md').write_text(report)
     print('Отчёт:', rep / 'report.md')
