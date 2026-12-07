@@ -1,6 +1,7 @@
 """Generate a traceable Russian report from a completed Colab experiment."""
 import base64, collections, html, json
 from pathlib import Path
+from os.path import relpath
 from datetime import datetime
 import numpy as np
 import pandas as pd
@@ -26,8 +27,10 @@ def save_map(cases,path):
     m.save(str(path))
 
 
-def run(output='outputs/colab'):
-    out=Path(output); rep=out/'report';rep.mkdir(exist_ok=True)
+def run(output='outputs/colab', report_dir='docs/practice'):
+    out = Path(output)
+    rep = Path(report_dir)
+    rep.mkdir(parents=True, exist_ok=True)
     metrics=json.loads((out/'metrics.json').read_text()); prod=out/'production'
     summary=pd.read_csv(prod/'track_summary.csv'); manifest=json.loads((prod/'manifest.json').read_text())
     cases={}; label_counts={}; full_evaluation=[]
@@ -109,6 +112,7 @@ def run(output='outputs/colab'):
     detail=[]
     for name,a in cases.items():
         f=a['features'];detail.append(f"{name}: id `{a['id']}`, {len(a['rows'])} точек, {f['duration_s']:.0f} с; максимальная скорость по координатам {f['max_speed_mps']:.1f} м/с; доля расхождений скоростей выше 100 м/с {f['mismatch_fraction']:.1%}; число чередующихся резких поворотов {f['saw_count']}.")
+    production_map = Path(relpath(prod / 'map.html', rep)).as_posix()
     report=f'''# Классификация траекторий полёта воздушных судов
 
 [Открыть ноутбук из GitHub в Colab](https://colab.research.google.com/github/arttr1/classification-of-aircraft-trajectories/blob/main/notebooks/flight_classification_colab.ipynb) · [Исходная копия на Google Drive](https://colab.research.google.com/drive/1dBorNnvlG9iXB8jnzQLTK-hqOQxORk89)
@@ -187,7 +191,7 @@ def run(output='outputs/colab'):
 
 ## Обработка потока и выходные файлы
 
-В {len(manifest['files'])} файлах алгоритм отнёс {counts.get('correct',0)} треков к корректным и {counts.get('incorrect',0)} к некорректным. Предварительный отбор исключил {counts.get('rejected',0)} треков. Подробные числа по датам находятся в `file_counts.csv`. `correct.json` и `incorrect.json` содержат исходные записи точек, отсортированные по времени внутри рейса, без добавления признаков модели. Категории треков и основания решения находятся в `track_summary.csv`. `rejected.json` сохраняет записи, не прошедшие предварительный отбор. На карте представлены первые восемь доступных примеров каждого класса. [Карта обработанного потока](../production/map.html)
+В {len(manifest['files'])} файлах алгоритм отнёс {counts.get('correct',0)} треков к корректным и {counts.get('incorrect',0)} к некорректным. Предварительный отбор исключил {counts.get('rejected',0)} треков. Подробные числа по датам находятся в `file_counts.csv`. `correct.json` и `incorrect.json` содержат исходные записи точек, отсортированные по времени внутри рейса, без добавления признаков модели. Категории треков и основания решения находятся в `track_summary.csv`. `rejected.json` сохраняет записи, не прошедшие предварительный отбор. На карте представлены первые восемь доступных примеров каждого класса. [Карта обработанного потока]({production_map})
 
 Эти категории являются результатом алгоритма. В частности, число записей в `correct.json` не означает число безошибочных полётов. Для разбора тестовых ошибок сохранён `test_predictions.csv`; для продолжения эксперимента — веса сети, параметры нормализации, разделение выборок и версии библиотек.
 

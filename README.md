@@ -4,7 +4,13 @@
 
 [Открыть ноутбук из GitHub в Colab](https://colab.research.google.com/github/arttr1/classification-of-aircraft-trajectories/blob/main/notebooks/flight_classification_colab.ipynb) · [Исходная копия на Google Drive](https://colab.research.google.com/drive/1dBorNnvlG9iXB8jnzQLTK-hqOQxORk89)
 
-[Отчёт по практике](outputs/colab/report/report.md) содержит схему алгоритма, сравнение реального манёвра с пилообразным дефектом и матрицы ошибок. Интерактивные HTML-карты можно скачать из репозитория и открыть в браузере.
+[Отчёт по практике](docs/practice/report.md) содержит схему алгоритма, сравнение манёвра с пилообразным дефектом и матрицы ошибок. Рисунки и таблицы отчёта лежат рядом в `docs/practice/`.
+
+HTML-файлы можно скачать и открыть в браузере:
+
+- [Отчёт с рисунками](docs/practice/report.html) удобен для чтения вне GitHub.
+- [Карта сравнения](docs/practice/cases_map.html) показывает оба размеченных примера. [Манёвр](docs/practice/case_1_map.html) и [пилообразный фрагмент](docs/practice/case_2_map.html) доступны на отдельных картах с увеличением нужного участка.
+- [Карта обработанного потока](outputs/colab/production/map.html) показывает по восемь примеров двух классов, присвоенных алгоритмом.
 
 Для повторного запуска загрузите материалы задания и поместите сырые JSON в `data/alltracks/`, а размеченные `CorrectData.json` и `DefectedData.json` в `data/examples/`. При необходимости поменяйте `PROJECT` в ноутбуке. Сырые данные и полные выходные JSON хранятся вне Git.
 

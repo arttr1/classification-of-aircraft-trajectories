@@ -18,7 +18,6 @@ outputs/colab/*
 !outputs/colab/excluded_examples.json
 !outputs/colab/gpu_model.pt
 !outputs/colab/confusion_matrix.png
-!outputs/colab/report/
 !outputs/colab/production/
 outputs/colab/production/*
 !outputs/colab/production/manifest.json
